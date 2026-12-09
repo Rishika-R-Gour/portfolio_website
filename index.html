@@ -2,17 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rishika Gour | Senior Solutions Engineer</title>
-<meta name="description" content="Senior Solutions Engineer focused on fintech APIs, payments, and integrations, with 7+ years across backend engineering and customer-facing technical delivery." />
-<meta property="og:title" content="Rishika Gour | Senior Solutions Engineer" />
-<meta property="og:description" content="Senior Solutions Engineer focused on fintech APIs, payments, and integrations, with 7+ years across backend engineering and customer-facing technical delivery." />
+<title>Rishika Gour | Solutions Engineer</title>
+<meta name="description" content="Solutions Engineer focused on APIs, payments, and applied AI, with 5+ years across backend engineering and customer-facing technical delivery." />
+<meta property="og:title" content="Rishika Gour | Solutions Engineer" />
+<meta property="og:description" content="Solutions Engineer focused on APIs, payments, and applied AI, with 5+ years across backend engineering and customer-facing technical delivery." />
 <meta property="og:image" content="https://rishika-r-gour.github.io/portfolio_website/thumbnail.png" />
 <meta property="og:url" content="https://rishika-r-gour.github.io/portfolio_website/" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Rishika Gour | Senior Solutions Engineer" />
-<meta name="twitter:description" content="Senior Solutions Engineer focused on fintech APIs, payments, and integrations, with 7+ years across backend engineering and customer-facing technical delivery." />
+<meta name="twitter:title" content="Rishika Gour | Solutions Engineer" />
+<meta name="twitter:description" content="Solutions Engineer focused on APIs, payments, and applied AI, with 5+ years across backend engineering and customer-facing technical delivery." />
 <meta name="twitter:image" content="https://rishika-r-gour.github.io/portfolio_website/thumbnail.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,12 +101,12 @@
 
   /* ===== HERO ===== */
   .hero {
-    min-height: 100vh;
+    min-height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding-top: 120px;
-    padding-bottom: 80px;
+    padding-bottom: 40px;
     position: relative;
   }
   .hero::before {
@@ -760,7 +761,7 @@
   /* ===== SKILLS ===== */
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
     gap: 16px;
   }
   .skill-group {
@@ -987,6 +988,9 @@
   @media (max-width: 540px) {
     .skills-grid { grid-template-columns: 1fr; }
   }
+  #about { padding-top: 40px; }
+  .contact-email { margin: 24px 0; overflow-wrap: anywhere; }
+  .demo-note { font-size: 13px; margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -996,7 +1000,7 @@
 <!-- NAV -->
 <nav>
   <div class="container inner">
-    <a href="#home" class="logo">RG©</a>
+    <a href="#home" class="logo">RG</a>
     <ul>
       <li><a href="#home" class="nav-link">Home</a></li>
       <li><a href="#about" class="nav-link">About</a></li>
@@ -1015,17 +1019,16 @@
     <h1>
       <span class="name">Rishika Gour</span>
     </h1>
-    <p class="hero-role">Senior Solutions Engineer | Fintech APIs, Payments &amp; Integrations</p>
+    <p class="hero-role">Solutions Engineer | APIs, Payments &amp; Applied AI</p>
     <p class="tagline">I turn customer requirements into practical API and integration solutions.</p>
-    <p class="hero-summary">7+ years across backend engineering, payment and transaction workflows, and customer-facing technical delivery. I lead technical discovery, deliver tailored demonstrations, and help teams troubleshoot integrations using Python, SQL, REST APIs, and webhooks.</p>
+    <p class="hero-summary">5+ years across backend engineering, payment and transaction workflows, and customer-facing technical delivery. I lead technical discovery, deliver tailored demonstrations, and help teams troubleshoot integrations using Python, SQL, REST APIs, and webhooks.</p>
     <ul class="hero-proof">
       <li><strong>20</strong> client accounts supported</li>
       <li><strong>30+</strong> tailored technical demonstrations and discussions</li>
-      <li><strong>20+</strong> REST endpoints built</li>
+      <li><strong>7 renewals · 4 expansions</strong> supported through demos and workshops</li>
     </ul>
     <div class="hero-actions">
       <a class="hero-button" href="#experience">View Experience</a>
-      <a class="hero-button" href="Rishika_Gour_Resume.pdf" download>Download Resume</a>
       <a href="#contact">Contact Me</a>
     </div>
 
@@ -1038,7 +1041,7 @@
         <button class="chat-prompt active" type="button" data-question="What experience do you bring?" data-answer="My background spans backend integrations at Webaashi Technologies, customer-facing solutions engineering at MediaSphere, forecasting research at UConn, and an AI operations assistant research prototype at FactoryTwin.">Experience</button>
         <button class="chat-prompt" type="button" data-question="What is your payments and API experience?" data-answer="At Webaashi Technologies, I built backend services and more than 20 REST endpoints supporting order, inventory, payment, vendor, and delivery workflows. My work included authentication, validation, retries, idempotency, logging, and reconciliation.">Payments &amp; APIs</button>
         <button class="chat-prompt" type="button" data-question="What technical skills do you use?" data-answer="Python, SQL, JavaScript, TypeScript, FastAPI, PostgreSQL, Redis, and React, alongside REST APIs, JSON, webhooks, authentication, data mapping, and request validation.">Technical Skills</button>
-        <button class="chat-prompt" type="button" data-question="How can we connect?" data-answer="Email me at rishika.rgour@gmail.com, connect with me on LinkedIn, or use the inquiry form below to discuss Senior Solutions Engineer opportunities.">Contact</button>
+        <button class="chat-prompt" type="button" data-question="How can we connect?" data-answer="Email me at rishika.rgour@gmail.com, connect with me on LinkedIn, or use the inquiry form below to discuss Solutions Engineer opportunities.">Contact</button>
       </div>
     </div>
   </div>
@@ -1061,7 +1064,7 @@
       <p class="degree">Master of Science in <em>Business Analytics &amp; Project Management</em></p>
       <p class="degree" style="font-size: 1rem; color: var(--muted); margin-bottom: 12px; font-weight: 400;">AI Concentration</p>
       <div class="school"><strong>University of Connecticut</strong> · School of Business</div>
-      <div class="duration">Aug 2024 — May 2026</div>
+      <div class="duration">Sep 2024 — May 2026</div>
     </div>
 
     <!-- Card 3: Career moments -->
@@ -1236,8 +1239,9 @@
     <article class="project-card">
       <div>
         <div class="project-number">Project 01</div>
-        <h3><a href="https://text-to-sql-genai-app-8lt2fj7tclwh4tpmbyt5fj.streamlit.app/" target="_blank" rel="noopener">Multi-Agent <em>SQL Intelligence</em> →</a></h3>
-        <p>A multi-agent GenAI system that translates natural-language questions into validated SQL workflows, using agent routing, query generation, execution checks, and response synthesis.</p>
+        <h3><a href="https://text-to-sql-genai-app-8lt2fj7tclwh4tpmbyt5fj.streamlit.app/" target="_blank" rel="noopener">Text-to-SQL <em>GenAI Application</em> →</a></h3>
+        <p>A multi-agent GenAI system that translates natural-language questions into validated SQL workflows, using agent routing, query generation, execution checks, and response synthesis. Reduced time to insights from hours to under 5 seconds.</p>
+        <p class="demo-note">Live demo: may take ~30 seconds to wake.</p>
       </div>
       <div class="project-tags">
         <span>Multi-Agent</span><span>LangChain</span><span>SQL</span><span>LLMs</span>
@@ -1247,8 +1251,9 @@
     <article class="project-card">
       <div>
         <div class="project-number">Project 02</div>
-        <h3><a href="https://financial-analytics-platform-n9edvj8l6feymn53arxoxi.streamlit.app" target="_blank" rel="noopener">AI/ML Forecasting <em>System</em> →</a></h3>
-        <p>An applied ML forecasting system for time-series signals, combining data ingestion, LSTM-style prediction workflows, risk indicators, and model-driven decision support.</p>
+        <h3><a href="https://financial-analytics-platform-n9edvj8l6feymn53arxoxi.streamlit.app" target="_blank" rel="noopener">Financial Analytics <em>Platform</em> →</a></h3>
+        <p>An applied ML forecasting system for time-series signals, combining data ingestion, LSTM-style prediction workflows, risk indicators, and model-driven decision support. Enabled 90% faster anomaly detection.</p>
+        <p class="demo-note">Live demo: may take ~30 seconds to wake.</p>
       </div>
       <div class="project-tags">
         <span>Forecasting</span><span>PyTorch</span><span>LSTM</span><span>ML Systems</span>
@@ -1259,7 +1264,7 @@
       <div>
         <div class="project-number">Project 03</div>
         <h3><a href="https://github.com/Rishika-R-Gour/supportsense-ai" target="_blank" rel="noopener">SupportSense <em>AI</em> →</a></h3>
-        <p>A RAG-based support intelligence project for retrieving knowledge, grounding responses, evaluating answer quality, and improving support workflows with LLM-powered search.</p>
+        <p>A RAG-based support intelligence project for retrieving knowledge, grounding responses, evaluating answer quality, and improving support workflows with LLM-powered search, with multi-tenant support and a 140-case evaluation suite.</p>
       </div>
       <div class="project-tags">
         <span>RAG</span><span>Vector Search</span><span>ChromaDB</span><span>RAGAS</span>
@@ -1269,11 +1274,11 @@
     <article class="project-card">
       <div>
         <div class="project-number">Project 04</div>
-        <h3><a href="https://github.com/Rishika-R-Gour/deep_learning_projects" target="_blank" rel="noopener">Deep Learning <em>Systems</em> →</a></h3>
-        <p>A collection of neural network and deep learning projects focused on model training, experimentation, evaluation, and applied AI problem-solving.</p>
+        <h3>FactoryTwin <em>AI Operations Assistant</em></h3>
+        <p>An industry capstone integrating 13 GraphQL actions with manufacturing workflows and local Ollama inference. Validated across 50+ evaluation scenarios, with 100% routing accuracy on a scoped 26-case routing test.</p>
       </div>
       <div class="project-tags">
-        <span>Deep Learning</span><span>PyTorch</span><span>Neural Networks</span><span>GitHub</span>
+        <span>LangGraph</span><span>GraphQL</span><span>Ollama</span><span>Evaluation</span>
       </div>
     </article>
   </div>
@@ -1336,6 +1341,17 @@
         <li>React</li>
       </ul>
     </div>
+    <div class="skill-group">
+      <h3>Applied AI</h3>
+      <ul>
+        <li>LangGraph</li>
+        <li>RAG</li>
+        <li>ChromaDB</li>
+        <li>Ollama</li>
+        <li>LLM evaluation</li>
+        <li>AWS</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -1363,16 +1379,6 @@
       <h3>Investment Foundations Program</h3>
       <div class="issuer">CFA Institute</div>
     </a>
-    <a class="cert-card" href="https://www.udemy.com/certificate/UC-ed3d0601-0608-4e99-ba10-c9b37f25c452/" target="_blank" rel="noopener">
-      <span class="verify">↗</span>
-      <h3>Product Management for AI & Data Science</h3>
-      <div class="issuer">Udemy</div>
-    </a>
-    <a class="cert-card" href="https://www.linkedin.com/learning/certificates/1deaf084985fcb999d412a3c02d2c157568a6846b96e22e43fa8153fdf1c90e2" target="_blank" rel="noopener">
-      <span class="verify">↗</span>
-      <h3>Project Management Foundations</h3>
-      <div class="issuer">LinkedIn Learning</div>
-    </a>
     <a class="cert-card" href="https://www.datacamp.com/completed/statement-of-accomplishment/track/9ec5c89593fc5a44bdc1038e5509803434be8002" target="_blank" rel="noopener">
       <span class="verify">↗</span>
       <h3>Associate AI Engineer for Developers</h3>
@@ -1382,16 +1388,6 @@
       <span class="verify">↗</span>
       <h3>Machine Learning Engineer</h3>
       <div class="issuer">DataCamp</div>
-    </a>
-    <a class="cert-card" href="https://www.coursera.org/account/accomplishments/professional-cert/LUZUC89AEPQ9" target="_blank" rel="noopener">
-      <span class="verify">↗</span>
-      <h3>IBM Data Science</h3>
-      <div class="issuer">IBM · Coursera</div>
-    </a>
-    <a class="cert-card" href="https://www.coursera.org/account/accomplishments/professional-cert/45F3B8NKKLCW" target="_blank" rel="noopener">
-      <span class="verify">↗</span>
-      <h3>Google Data Analytics</h3>
-      <div class="issuer">Google · Coursera</div>
     </a>
   </div>
 </section>
@@ -1415,8 +1411,8 @@
           <input type="text" name="name" autocomplete="name" required>
         </label>
         <label>
-          Contact
-          <input type="text" name="contact" autocomplete="tel">
+          Company
+          <input type="text" name="company" autocomplete="organization">
         </label>
         <label>
           Email
@@ -1430,6 +1426,7 @@
         <button type="submit">Send inquiry →</button>
       </form>
 
+      <p class="contact-email"><a href="mailto:rishika.rgour@gmail.com">rishika.rgour@gmail.com</a></p>
       <div class="contact-buttons">
         <a class="contact-button" href="https://www.linkedin.com/in/rishikagour/" target="_blank" rel="noopener" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" aria-hidden="true">
