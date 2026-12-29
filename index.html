@@ -749,6 +749,9 @@
     line-height: 1.6;
     margin-bottom: 28px;
   }
+  .project-card .project-stack { color: var(--accent); font-size: 14px; margin-bottom: 20px; }
+  .project-card ul { padding-left: 20px; color: var(--muted); line-height: 1.6; }
+  .project-card li + li { margin-top: 12px; }
   .project-tags {
     display: flex; gap: 10px; flex-wrap: wrap;
     font-family: var(--mono); font-size: 11px; text-transform: uppercase;
@@ -1202,17 +1205,41 @@
   <div class="projects-grid">
     <article class="project-card">
       <div>
-        <h3>PayFlow <em>AI</em></h3>
-        <p>Autonomous payment reconciliation agent using CrewAI, LangGraph, AWS Bedrock, and FastAPI. Handles 200–500 cases a month across two gateways and cuts manual reconciliation effort 85%.</p>
+        <h3>PayFlow AI — <em>Autonomous Payment Reconciliation Agent</em></h3>
+        <p class="project-stack">Python, CrewAI, LangGraph, AWS Bedrock, LangSmith, FastAPI, PostgreSQL.</p>
+        <ul>
+          <li>Built a multi-agent system that works 200–500 reconciliation cases a month across two payment gateways — matching transactions, flagging discrepancies, and generating cost-savings reports autonomously — cutting manual reconciliation effort 85%.</li>
+          <li>Added LangSmith trace-level evaluation to catch and debug bad agent runs before they affected output, keeping the pipeline reliable enough to run unattended.</li>
+        </ul>
       </div>
-      <div class="project-tags"><span>CrewAI</span><span>LangGraph</span><span>AWS Bedrock</span><span>FastAPI</span></div>
     </article>
     <article class="project-card">
       <div>
-        <h3><a href="https://github.com/Rishika-R-Gour/supportsense-ai" target="_blank" rel="noopener">SupportSense <em>AI Support Agent</em></a></h3>
-        <p>Tenant-isolated support platform with cited ticket insights, typed tools, and guardrails. Shipped with 76 automated tests and a 140-case evaluation suite using LangGraph, FastAPI, PostgreSQL, and ChromaDB.</p>
+        <h3><a href="https://github.com/Rishika-R-Gour/supportsense-ai" target="_blank" rel="noopener">SupportSense — <em>AI Support Agent</em></a></h3>
+        <p class="project-stack">Python, LangGraph, FastAPI, PostgreSQL, ChromaDB, Docker, Terraform.</p>
+        <ul>
+          <li>Built a support platform that returns cited ticket insights and follow-up answers, with typed tools, tenant-isolated retrieval, supervisor approvals, guardrails, and full audit history.</li>
+          <li>Wrote 76 automated tests and a 140-case evaluation suite covering intent, tool selection, citations, escalation, and prompt injection; packaged the stack with Docker Compose and Terraform for AWS.</li>
+        </ul>
       </div>
-      <div class="project-tags"><span>RAG</span><span>LangGraph</span><span>ChromaDB</span><span>Evaluation</span></div>
+    </article>
+    <article class="project-card">
+      <div>
+        <h3><a href="https://text-to-sql-genai-app-8lt2fj7tclwh4tpmbyt5fj.streamlit.app/" target="_blank" rel="noopener">Governed <em>Text-to-SQL</em></a></h3>
+        <p class="project-stack">Python, Gemini, Streamlit, SQLite, multi-agent architecture.</p>
+        <ul>
+          <li>Built a natural-language querying application for business users with planning, validation, optimization, and execution stages, returning results in under 5 seconds with role-based access control across 4 user roles.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="project-card">
+      <div>
+        <h3>Pre-Sales AI Copilot — <em>Demo &amp; RFP Automation</em></h3>
+        <p class="project-stack">Python, CrewAI, LangGraph, RAG, Gong API, Azure AI, Vertex AI, ChromaDB.</p>
+        <ul>
+          <li>Built a RAG copilot with A2A orchestration that reads call transcripts and CRM data to draft 5–10 tailored demo scripts and source-cited RFP responses a week, saving 10–15 hours and 60% of the documentation time.</li>
+        </ul>
+      </div>
     </article>
   </div>
 </section>
