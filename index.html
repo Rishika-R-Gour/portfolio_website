@@ -788,6 +788,7 @@
   }
   .skill-group ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
   .skill-group li { font-family: var(--sans); font-size: 14px; color: var(--fg); line-height: 1.35; }
+  .skill-group p { color: var(--fg); font-size: 16px; line-height: 1.55; overflow-wrap: anywhere; }
 
   /* ===== CERTIFICATIONS ===== */
   .certs-list {
@@ -1253,15 +1254,22 @@
   <h2 class="section-title"><em>Capabilities</em></h2>
 
   <div class="skills-grid">
-    <div class="skill-group"><h3>AI &amp; LLM</h3><ul>
-      <li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>MCP</li><li>A2A orchestration</li><li>RAG</li><li>ChromaDB</li><li>Guardrails &amp; evals</li><li>LangSmith</li><li>OpenTelemetry</li>
-    </ul></div>
-    <div class="skill-group"><h3>Pre-Sales &amp; Payments</h3><ul>
-      <li>Discovery</li><li>Solution architecture</li><li>Demos</li><li>POCs</li><li>RFP/RFI</li><li>MEDDPICC</li><li>API integrations</li><li>PCI-DSS</li>
-    </ul></div>
-    <div class="skill-group"><h3>Cloud &amp; APIs</h3><ul>
-      <li>REST</li><li>GraphQL</li><li>OAuth 2.0</li><li>Python</li><li>SQL</li><li>PostgreSQL</li><li>AWS (Lambda, API Gateway, EKS, Bedrock)</li><li>Azure AI</li><li>Vertex AI</li><li>Docker</li><li>Kubernetes</li><li>Kafka</li><li>CI/CD</li><li>Salesforce</li><li>HubSpot</li><li>Git</li><li>Jira</li>
-    </ul></div>
+    <div class="skill-group">
+      <h3>Languages &amp; APIs</h3>
+      <p>Python, Java, SQL (PostgreSQL, MySQL). FastAPI, REST &amp; GraphQL APIs, OAuth 2.0. Docker, Git.</p>
+    </div>
+    <div class="skill-group">
+      <h3>Agents &amp; GenAI</h3>
+      <p>Agent orchestration (LangGraph, CrewAI, MCP tool integration), multi-step workflows, state management, human-in-the-loop, error recovery &amp; fallback, prompt engineering, few-shot design, RAG, vector DBs (ChromaDB), data pre-processing.</p>
+    </div>
+    <div class="skill-group">
+      <h3>Evaluation &amp; Guardrails</h3>
+      <p>Automated testbeds (LangSmith), LLM-as-a-judge, task completion, tool-call correctness, semantic similarity, hallucination &amp; latency metrics, golden datasets, synthetic benchmarks. Prompt-injection defense, toxicity filtering, PII redaction, execution tracing.</p>
+    </div>
+    <div class="skill-group">
+      <h3>CI/CD &amp; Cloud</h3>
+      <p>Evaluation gates &amp; test automation (GitHub Actions, Harness), Terraform (IaC), Kubernetes, Kafka, AWS (Lambda, EKS, Bedrock).</p>
+    </div>
   </div>
 </section>
 
